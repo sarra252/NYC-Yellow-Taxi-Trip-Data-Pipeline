@@ -1,0 +1,830 @@
+2026-01-01 14:55:04.957 | Borough mapping: {'Brooklyn': 5, 'Unknown': 1, 'Bronx': 0, 'EWR': 2, 'Queens': 4, 'Staten Island': 6, 'Manhattan': 3}
+2026-01-01 14:55:13.660 | Written: 10000
+2026-01-01 14:55:13.661 | Write throughput: 1149 events/s
+2026-01-01 14:55:20.829 | Written: 20000
+2026-01-01 14:55:20.829 | Write throughput: 1260 events/s
+2026-01-01 14:55:25.219 | Written: 30000
+2026-01-01 14:55:25.219 | Write throughput: 1481 events/s
+2026-01-01 14:55:29.780 | Written: 40000
+2026-01-01 14:55:29.780 | Write throughput: 1611 events/s
+2026-01-01 14:55:34.413 | Written: 50000
+2026-01-01 14:55:34.413 | Write throughput: 1697 events/s
+2026-01-01 14:55:39.020 | Written: 60000
+2026-01-01 14:55:39.020 | Write throughput: 1762 events/s
+2026-01-01 14:55:43.832 | Written: 70000
+2026-01-01 14:55:43.832 | Write throughput: 1801 events/s
+2026-01-01 14:55:48.115 | Written: 80000
+2026-01-01 14:55:48.115 | Write throughput: 1854 events/s
+2026-01-01 14:55:52.817 | Written: 90000
+2026-01-01 14:55:52.817 | Write throughput: 1881 events/s
+2026-01-01 14:55:56.751 | Written: 100000
+2026-01-01 14:55:56.751 | Write throughput: 1931 events/s
+2026-01-01 14:56:03.120 | Written: 110000
+2026-01-01 14:56:03.121 | Write throughput: 1891 events/s
+2026-01-01 14:56:07.276 | Written: 120000
+2026-01-01 14:56:07.276 | Write throughput: 1926 events/s
+2026-01-01 14:56:10.981 | Written: 130000
+2026-01-01 14:56:10.982 | Write throughput: 1969 events/s
+2026-01-01 14:56:14.207 | Written: 140000
+2026-01-01 14:56:14.207 | Write throughput: 2022 events/s
+2026-01-01 14:56:17.029 | Written: 150000
+2026-01-01 14:56:17.029 | Write throughput: 2081 events/s
+2026-01-01 14:56:21.482 | Written: 160000
+2026-01-01 14:56:21.482 | Write throughput: 2091 events/s
+2026-01-01 14:56:28.075 | Written: 170000
+2026-01-01 14:56:28.075 | Write throughput: 2045 events/s
+2026-01-01 14:56:31.818 | Written: 180000
+2026-01-01 14:56:31.818 | Write throughput: 2072 events/s
+2026-01-01 14:56:34.935 | Written: 190000
+2026-01-01 14:56:34.935 | Write throughput: 2112 events/s
+2026-01-01 14:56:38.158 | Written: 200000
+2026-01-01 14:56:38.158 | Write throughput: 2146 events/s
+2026-01-01 14:56:42.102 | Written: 210000
+2026-01-01 14:56:42.102 | Write throughput: 2162 events/s
+2026-01-01 14:56:44.820 | Written: 220000
+2026-01-01 14:56:44.820 | Write throughput: 2203 events/s
+2026-01-01 14:56:47.861 | Written: 230000
+2026-01-01 14:56:47.861 | Write throughput: 2235 events/s
+2026-01-01 14:56:51.608 | Written: 240000
+2026-01-01 14:56:51.608 | Write throughput: 2250 events/s
+2026-01-01 14:56:53.947 | Written: 250000
+2026-01-01 14:56:53.947 | Write throughput: 2294 events/s
+2026-01-01 14:56:56.870 | Written: 260000
+2026-01-01 14:56:56.870 | Write throughput: 2323 events/s
+2026-01-01 14:56:59.714 | Written: 270000
+2026-01-01 14:56:59.714 | Write throughput: 2353 events/s
+2026-01-01 14:57:04.066 | Written: 280000
+2026-01-01 14:57:04.067 | Write throughput: 2351 events/s
+2026-01-01 14:57:07.150 | Written: 290000
+2026-01-01 14:57:07.150 | Write throughput: 2373 events/s
+2026-01-01 14:57:10.317 | Written: 300000
+2026-01-01 14:57:10.317 | Write throughput: 2393 events/s
+2026-01-01 14:57:14.229 | Written: 310000
+2026-01-01 14:57:14.229 | Write throughput: 2398 events/s
+2026-01-01 14:57:18.092 | Written: 320000
+2026-01-01 14:57:18.092 | Write throughput: 2404 events/s
+2026-01-01 14:57:23.686 | Written: 330000
+2026-01-01 14:57:23.687 | Write throughput: 2379 events/s
+2026-01-01 14:57:26.586 | Written: 340000
+2026-01-01 14:57:26.586 | Write throughput: 2401 events/s
+2026-01-01 14:57:29.897 | Written: 350000
+2026-01-01 14:57:29.897 | Write throughput: 2415 events/s
+2026-01-01 14:57:33.099 | Written: 360000
+2026-01-01 14:57:33.099 | Write throughput: 2430 events/s
+2026-01-01 14:57:35.552 | Written: 370000
+2026-01-01 14:57:35.553 | Write throughput: 2457 events/s
+2026-01-01 14:57:38.967 | Written: 380000
+2026-01-01 14:57:38.967 | Write throughput: 2467 events/s
+2026-01-01 14:57:41.994 | Written: 390000
+2026-01-01 14:57:41.994 | Write throughput: 2483 events/s
+2026-01-01 14:57:44.926 | Written: 400000
+2026-01-01 14:57:44.926 | Write throughput: 2500 events/s
+2026-01-01 14:57:47.763 | Written: 410000
+2026-01-01 14:57:47.763 | Write throughput: 2518 events/s
+2026-01-01 14:57:50.759 | Written: 420000
+2026-01-01 14:57:50.759 | Write throughput: 2533 events/s
+2026-01-01 14:57:54.345 | Written: 430000
+2026-01-01 14:57:54.345 | Write throughput: 2539 events/s
+2026-01-01 14:57:56.847 | Written: 440000
+2026-01-01 14:57:56.847 | Write throughput: 2560 events/s
+2026-01-01 14:58:00.135 | Written: 450000
+2026-01-01 14:58:00.135 | Write throughput: 2569 events/s
+2026-01-01 14:58:03.463 | Written: 460000
+2026-01-01 14:58:03.463 | Write throughput: 2577 events/s
+2026-01-01 14:58:05.871 | Written: 470000
+2026-01-01 14:58:05.871 | Write throughput: 2598 events/s
+2026-01-01 14:58:11.401 | Written: 480000
+2026-01-01 14:58:11.401 | Write throughput: 2575 events/s
+2026-01-01 14:58:14.598 | Written: 490000
+2026-01-01 14:58:14.598 | Write throughput: 2584 events/s
+2026-01-01 14:58:17.564 | Written: 500000
+2026-01-01 14:58:17.564 | Write throughput: 2596 events/s
+2026-01-01 14:58:20.472 | Written: 510000
+2026-01-01 14:58:20.472 | Write throughput: 2609 events/s
+2026-01-01 14:58:22.967 | Written: 520000
+2026-01-01 14:58:22.967 | Write throughput: 2626 events/s
+2026-01-01 14:58:25.968 | Written: 530000
+2026-01-01 14:58:25.968 | Write throughput: 2637 events/s
+2026-01-01 14:58:29.113 | Written: 540000
+2026-01-01 14:58:29.114 | Write throughput: 2645 events/s
+2026-01-01 14:58:32.334 | Written: 550000
+2026-01-01 14:58:32.334 | Write throughput: 2652 events/s
+2026-01-01 14:58:34.908 | Written: 560000
+2026-01-01 14:58:34.909 | Write throughput: 2667 events/s
+2026-01-01 14:58:39.224 | Written: 570000
+2026-01-01 14:58:39.224 | Write throughput: 2660 events/s
+2026-01-01 14:58:42.115 | Written: 580000
+2026-01-01 14:58:42.115 | Write throughput: 2671 events/s
+2026-01-01 14:58:44.745 | Written: 590000
+2026-01-01 14:58:44.745 | Write throughput: 2684 events/s
+2026-01-01 14:58:48.674 | Written: 600000
+2026-01-01 14:58:48.675 | Write throughput: 2682 events/s
+2026-01-01 14:58:51.381 | Written: 610000
+2026-01-01 14:58:51.381 | Write throughput: 2694 events/s
+2026-01-01 14:58:54.428 | Written: 620000
+2026-01-01 14:58:54.428 | Write throughput: 2702 events/s
+2026-01-01 14:58:57.757 | Written: 630000
+2026-01-01 14:58:57.757 | Write throughput: 2706 events/s
+2026-01-01 14:59:02.469 | Written: 640000
+2026-01-01 14:59:02.469 | Write throughput: 2695 events/s
+2026-01-01 14:59:07.824 | Written: 650000
+2026-01-01 14:59:07.824 | Write throughput: 2676 events/s
+2026-01-01 15:00:17.530 | Written: 660000
+2026-01-01 15:00:17.530 | Write throughput: 2112 events/s
+2026-01-01 15:00:22.501 | Written: 670000
+2026-01-01 15:00:22.501 | Write throughput: 2110 events/s
+2026-01-01 14:59:23.112 | Written: 680000
+2026-01-01 14:59:23.112 | Write throughput: 2634 events/s
+2026-01-01 14:59:28.648 | Written: 690000
+2026-01-01 14:59:28.649 | Write throughput: 2617 events/s
+2026-01-01 14:59:34.182 | Written: 700000
+2026-01-01 14:59:34.182 | Write throughput: 2600 events/s
+2026-01-01 14:59:37.730 | Written: 710000
+2026-01-01 14:59:37.730 | Write throughput: 2603 events/s
+2026-01-01 14:59:40.679 | Written: 720000
+2026-01-01 14:59:40.679 | Write throughput: 2611 events/s
+2026-01-01 14:59:44.633 | Written: 730000
+2026-01-01 14:59:44.633 | Write throughput: 2610 events/s
+2026-01-01 14:59:47.973 | Written: 740000
+2026-01-01 14:59:47.973 | Write throughput: 2615 events/s
+2026-01-01 14:59:51.215 | Written: 750000
+2026-01-01 14:59:51.215 | Write throughput: 2620 events/s
+2026-01-01 14:59:54.155 | Written: 760000
+2026-01-01 14:59:54.155 | Write throughput: 2628 events/s
+2026-01-01 14:59:56.919 | Written: 770000
+2026-01-01 14:59:56.919 | Write throughput: 2637 events/s
+2026-01-01 15:00:00.197 | Written: 780000
+2026-01-01 15:00:00.197 | Write throughput: 2642 events/s
+2026-01-01 15:00:04.603 | Written: 790000
+2026-01-01 15:00:04.604 | Write throughput: 2636 events/s
+2026-01-01 15:00:10.127 | Written: 800000
+2026-01-01 15:00:10.127 | Write throughput: 2621 events/s
+2026-01-01 15:00:13.861 | Written: 810000
+2026-01-01 15:00:13.862 | Write throughput: 2622 events/s
+2026-01-01 15:00:16.603 | Written: 820000
+2026-01-01 15:00:16.603 | Write throughput: 2631 events/s
+2026-01-01 15:00:20.544 | Written: 830000
+2026-01-01 15:00:20.544 | Write throughput: 2630 events/s
+2026-01-01 15:00:22.954 | Written: 840000
+2026-01-01 15:00:22.954 | Write throughput: 2642 events/s
+2026-01-01 15:00:25.770 | Written: 850000
+2026-01-01 15:00:25.770 | Write throughput: 2650 events/s
+2026-01-01 15:00:28.655 | Written: 860000
+2026-01-01 15:00:28.655 | Write throughput: 2657 events/s
+2026-01-01 15:00:31.561 | Written: 870000
+2026-01-01 15:00:31.561 | Write throughput: 2664 events/s
+2026-01-01 15:01:37.861 | Written: 880000
+2026-01-01 15:01:37.861 | Write throughput: 2240 events/s
+2026-01-01 15:01:40.390 | Written: 890000
+2026-01-01 15:01:40.390 | Write throughput: 2251 events/s
+2026-01-01 15:01:44.098 | Written: 900000
+2026-01-01 15:01:44.098 | Write throughput: 2255 events/s
+2026-01-01 15:01:46.725 | Written: 910000
+2026-01-01 15:01:46.725 | Write throughput: 2265 events/s
+2026-01-01 15:01:49.665 | Written: 920000
+2026-01-01 15:01:49.665 | Write throughput: 2273 events/s
+2026-01-01 15:01:52.264 | Written: 930000
+2026-01-01 15:01:52.264 | Write throughput: 2283 events/s
+2026-01-01 15:01:54.987 | Written: 940000
+2026-01-01 15:01:54.987 | Write throughput: 2293 events/s
+2026-01-01 15:02:00.631 | Written: 950000
+2026-01-01 15:02:00.631 | Write throughput: 2285 events/s
+2026-01-01 15:02:03.781 | Written: 960000
+2026-01-01 15:02:03.781 | Write throughput: 2292 events/s
+2026-01-01 15:01:03.210 | Written: 970000
+2026-01-01 15:01:03.210 | Write throughput: 2708 events/s
+2026-01-01 15:01:05.917 | Written: 980000
+2026-01-01 15:01:05.917 | Write throughput: 2715 events/s
+2026-01-01 15:01:08.661 | Written: 990000
+2026-01-01 15:01:08.661 | Write throughput: 2722 events/s
+2026-01-01 15:02:15.127 | Written: 1000000
+2026-01-01 15:02:15.128 | Write throughput: 2325 events/s
+2026-01-01 15:02:17.531 | Written: 1010000
+2026-01-01 15:02:17.531 | Write throughput: 2335 events/s
+2026-01-01 15:02:19.843 | Written: 1020000
+2026-01-01 15:02:19.843 | Write throughput: 2345 events/s
+2026-01-01 15:02:22.994 | Written: 1030000
+2026-01-01 15:02:22.994 | Write throughput: 2351 events/s
+2026-01-01 15:02:25.721 | Written: 1040000
+2026-01-01 15:02:25.721 | Write throughput: 2360 events/s
+2026-01-01 15:02:28.296 | Written: 1050000
+2026-01-01 15:02:28.296 | Write throughput: 2368 events/s
+2026-01-01 15:02:30.687 | Written: 1060000
+2026-01-01 15:02:30.687 | Write throughput: 2378 events/s
+2026-01-01 15:02:33.699 | Written: 1070000
+2026-01-01 15:02:33.699 | Write throughput: 2384 events/s
+2026-01-01 15:01:32.575 | Written: 1080000
+2026-01-01 15:01:32.575 | Write throughput: 2786 events/s
+2026-01-01 15:01:35.132 | Written: 1090000
+2026-01-01 15:01:35.132 | Write throughput: 2794 events/s
+2026-01-01 15:01:38.747 | Written: 1100000
+2026-01-01 15:01:38.747 | Write throughput: 2793 events/s
+2026-01-01 15:02:47.324 | Written: 1110000
+2026-01-01 15:02:47.324 | Write throughput: 2401 events/s
+2026-01-01 15:02:51.899 | Written: 1120000
+2026-01-01 15:02:51.899 | Write throughput: 2399 events/s
+2026-01-01 15:02:56.455 | Written: 1130000
+2026-01-01 15:02:56.455 | Write throughput: 2397 events/s
+2026-01-01 15:01:57.740 | Written: 1140000
+2026-01-01 15:01:57.740 | Write throughput: 2762 events/s
+2026-01-01 15:02:02.930 | Written: 1150000
+2026-01-01 15:02:02.930 | Write throughput: 2751 events/s
+2026-01-01 15:02:08.584 | Written: 1160000
+2026-01-01 15:02:08.584 | Write throughput: 2738 events/s
+2026-01-01 15:02:13.713 | Written: 1170000
+2026-01-01 15:02:13.713 | Write throughput: 2729 events/s
+2026-01-01 15:02:19.531 | Written: 1180000
+2026-01-01 15:02:19.531 | Write throughput: 2715 events/s
+2026-01-01 15:02:23.751 | Written: 1190000
+2026-01-01 15:02:23.751 | Write throughput: 2712 events/s
+2026-01-01 15:02:27.909 | Written: 1200000
+2026-01-01 15:02:27.909 | Write throughput: 2709 events/s
+2026-01-01 15:02:33.900 | Written: 1210000
+2026-01-01 15:02:33.901 | Write throughput: 2695 events/s
+2026-01-01 15:02:39.050 | Written: 1220000
+2026-01-01 15:02:39.050 | Write throughput: 2687 events/s
+2026-01-01 15:02:42.219 | Written: 1230000
+2026-01-01 15:02:42.219 | Write throughput: 2690 events/s
+2026-01-01 15:02:45.066 | Written: 1240000
+2026-01-01 15:02:45.066 | Write throughput: 2695 events/s
+2026-01-01 15:02:47.717 | Written: 1250000
+2026-01-01 15:02:47.717 | Write throughput: 2701 events/s
+2026-01-01 15:02:52.564 | Written: 1260000
+2026-01-01 15:02:52.565 | Write throughput: 2695 events/s
+2026-01-01 15:02:56.428 | Written: 1270000
+2026-01-01 15:02:56.428 | Write throughput: 2694 events/s
+2026-01-01 15:02:59.190 | Written: 1280000
+2026-01-01 15:02:59.190 | Write throughput: 2699 events/s
+2026-01-01 15:03:02.446 | Written: 1290000
+2026-01-01 15:03:02.446 | Write throughput: 2702 events/s
+2026-01-01 15:03:05.624 | Written: 1300000
+2026-01-01 15:03:05.626 | Write throughput: 2705 events/s
+2026-01-01 15:03:08.083 | Written: 1310000
+2026-01-01 15:03:08.083 | Write throughput: 2712 events/s
+2026-01-01 15:03:10.895 | Written: 1320000
+2026-01-01 15:03:10.895 | Write throughput: 2716 events/s
+2026-01-01 15:03:13.406 | Written: 1330000
+2026-01-01 15:03:13.406 | Write throughput: 2723 events/s
+2026-01-01 15:03:16.402 | Written: 1340000
+2026-01-01 15:03:16.403 | Write throughput: 2727 events/s
+2026-01-01 15:03:18.680 | Written: 1350000
+2026-01-01 15:03:18.680 | Write throughput: 2734 events/s
+2026-01-01 15:03:21.639 | Written: 1360000
+2026-01-01 15:03:21.639 | Write throughput: 2738 events/s
+2026-01-01 15:03:24.503 | Written: 1370000
+2026-01-01 15:03:24.503 | Write throughput: 2743 events/s
+2026-01-01 15:03:27.454 | Written: 1380000
+2026-01-01 15:03:27.454 | Write throughput: 2746 events/s
+2026-01-01 15:03:30.049 | Written: 1390000
+2026-01-01 15:03:30.049 | Write throughput: 2752 events/s
+2026-01-01 15:03:32.444 | Written: 1400000
+2026-01-01 15:03:32.445 | Write throughput: 2759 events/s
+2026-01-01 15:03:35.481 | Written: 1410000
+2026-01-01 15:03:35.482 | Write throughput: 2762 events/s
+2026-01-01 15:03:40.892 | Written: 1420000
+2026-01-01 15:03:40.892 | Write throughput: 2752 events/s
+2026-01-01 15:03:44.146 | Written: 1430000
+2026-01-01 15:03:44.146 | Write throughput: 2754 events/s
+2026-01-01 15:03:46.607 | Written: 1440000
+2026-01-01 15:03:46.607 | Write throughput: 2760 events/s
+2026-01-01 15:03:49.355 | Written: 1450000
+2026-01-01 15:03:49.355 | Write throughput: 2765 events/s
+2026-01-01 15:03:52.071 | Written: 1460000
+2026-01-01 15:03:52.071 | Write throughput: 2770 events/s
+2026-01-01 15:03:55.184 | Written: 1470000
+2026-01-01 15:03:55.184 | Write throughput: 2772 events/s
+2026-01-01 15:03:57.849 | Written: 1480000
+2026-01-01 15:03:57.849 | Write throughput: 2777 events/s
+2026-01-01 15:04:01.187 | Written: 1490000
+2026-01-01 15:04:01.187 | Write throughput: 2779 events/s
+2026-01-01 15:04:04.116 | Written: 1500000
+2026-01-01 15:04:04.116 | Write throughput: 2782 events/s
+2026-01-01 15:04:06.660 | Written: 1510000
+2026-01-01 15:04:06.660 | Write throughput: 2788 events/s
+2026-01-01 15:04:09.643 | Written: 1520000
+2026-01-01 15:04:09.643 | Write throughput: 2791 events/s
+2026-01-01 15:04:12.297 | Written: 1530000
+2026-01-01 15:04:12.297 | Write throughput: 2795 events/s
+2026-01-01 15:04:15.014 | Written: 1540000
+2026-01-01 15:04:15.014 | Write throughput: 2800 events/s
+2026-01-01 15:04:17.524 | Written: 1550000
+2026-01-01 15:04:17.524 | Write throughput: 2805 events/s
+2026-01-01 15:04:20.881 | Written: 1560000
+2026-01-01 15:04:20.881 | Write throughput: 2806 events/s
+2026-01-01 15:04:23.955 | Written: 1570000
+2026-01-01 15:04:23.955 | Write throughput: 2809 events/s
+2026-01-01 15:04:28.212 | Written: 1580000
+2026-01-01 15:04:28.212 | Write throughput: 2805 events/s
+2026-01-01 15:04:33.121 | Written: 1590000
+2026-01-01 15:04:33.121 | Write throughput: 2798 events/s
+2026-01-01 15:04:37.637 | Written: 1600000
+2026-01-01 15:04:37.637 | Write throughput: 2794 events/s
+2026-01-01 15:04:42.894 | Written: 1610000
+2026-01-01 15:04:42.894 | Write throughput: 2786 events/s
+2026-01-01 15:04:48.925 | Written: 1620000
+2026-01-01 15:04:48.925 | Write throughput: 2774 events/s
+2026-01-01 15:04:55.029 | Written: 1630000
+2026-01-01 15:04:55.029 | Write throughput: 2762 events/s
+2026-01-01 15:05:01.350 | Written: 1640000
+2026-01-01 15:05:01.350 | Write throughput: 2750 events/s
+2026-01-01 15:05:06.690 | Written: 1650000
+2026-01-01 15:05:06.690 | Write throughput: 2742 events/s
+2026-01-01 15:05:12.492 | Written: 1660000
+2026-01-01 15:05:12.492 | Write throughput: 2732 events/s
+2026-01-01 15:05:18.116 | Written: 1670000
+2026-01-01 15:05:18.117 | Write throughput: 2724 events/s
+2026-01-01 15:05:23.942 | Written: 1680000
+2026-01-01 15:05:23.942 | Write throughput: 2714 events/s
+2026-01-01 15:05:29.605 | Written: 1690000
+2026-01-01 15:05:29.605 | Write throughput: 2706 events/s
+2026-01-01 15:05:34.698 | Written: 1700000
+2026-01-01 15:05:34.699 | Write throughput: 2700 events/s
+2026-01-01 15:05:40.265 | Written: 1710000
+2026-01-01 15:05:40.265 | Write throughput: 2692 events/s
+2026-01-01 15:05:45.887 | Written: 1720000
+2026-01-01 15:05:45.887 | Write throughput: 2684 events/s
+2026-01-01 15:05:50.410 | Written: 1730000
+2026-01-01 15:05:50.410 | Write throughput: 2680 events/s
+2026-01-01 15:05:55.261 | Written: 1740000
+2026-01-01 15:05:55.261 | Write throughput: 2676 events/s
+2026-01-01 15:05:58.263 | Written: 1750000
+2026-01-01 15:05:58.263 | Write throughput: 2679 events/s
+2026-01-01 15:06:01.376 | Written: 1760000
+2026-01-01 15:06:01.376 | Write throughput: 2681 events/s
+2026-01-01 15:06:04.161 | Written: 1770000
+2026-01-01 15:06:04.161 | Write throughput: 2685 events/s
+2026-01-01 15:06:06.388 | Written: 1780000
+2026-01-01 15:06:06.388 | Write throughput: 2691 events/s
+2026-01-01 15:06:09.079 | Written: 1790000
+2026-01-01 15:06:09.079 | Write throughput: 2695 events/s
+2026-01-01 15:06:11.848 | Written: 1800000
+2026-01-01 15:06:11.848 | Write throughput: 2699 events/s
+2026-01-01 15:06:14.751 | Written: 1810000
+2026-01-01 15:06:14.751 | Write throughput: 2702 events/s
+2026-01-01 15:06:17.032 | Written: 1820000
+2026-01-01 15:06:17.032 | Write throughput: 2708 events/s
+2026-01-01 15:06:19.877 | Written: 1830000
+2026-01-01 15:06:19.877 | Write throughput: 2711 events/s
+2026-01-01 15:06:22.653 | Written: 1840000
+2026-01-01 15:06:22.654 | Write throughput: 2715 events/s
+2026-01-01 15:06:25.455 | Written: 1850000
+2026-01-01 15:06:25.455 | Write throughput: 2719 events/s
+2026-01-01 15:06:28.813 | Written: 1860000
+2026-01-01 15:06:28.813 | Write throughput: 2720 events/s
+2026-01-01 15:06:32.323 | Written: 1870000
+2026-01-01 15:06:32.323 | Write throughput: 2721 events/s
+2026-01-01 15:06:35.697 | Written: 1880000
+2026-01-01 15:06:35.697 | Write throughput: 2722 events/s
+2026-01-01 15:06:40.246 | Written: 1890000
+2026-01-01 15:06:40.246 | Write throughput: 2718 events/s
+2026-01-01 15:06:43.362 | Written: 1900000
+2026-01-01 15:06:43.362 | Write throughput: 2720 events/s
+2026-01-01 15:06:45.819 | Written: 1910000
+2026-01-01 15:06:45.819 | Write throughput: 2725 events/s
+2026-01-01 15:06:48.649 | Written: 1920000
+2026-01-01 15:06:48.649 | Write throughput: 2728 events/s
+2026-01-01 15:06:51.395 | Written: 1930000
+2026-01-01 15:06:51.395 | Write throughput: 2732 events/s
+2026-01-01 15:06:53.976 | Written: 1940000
+2026-01-01 15:06:53.976 | Write throughput: 2736 events/s
+2026-01-01 15:06:56.574 | Written: 1950000
+2026-01-01 15:06:56.574 | Write throughput: 2740 events/s
+2026-01-01 15:06:59.407 | Written: 1960000
+2026-01-01 15:06:59.407 | Write throughput: 2743 events/s
+2026-01-01 15:07:02.251 | Written: 1970000
+2026-01-01 15:07:02.251 | Write throughput: 2746 events/s
+2026-01-01 15:07:05.139 | Written: 1980000
+2026-01-01 15:07:05.139 | Write throughput: 2749 events/s
+2026-01-01 15:07:07.424 | Written: 1990000
+2026-01-01 15:07:07.424 | Write throughput: 2754 events/s
+2026-01-01 15:07:10.759 | Written: 2000000
+2026-01-01 15:07:10.759 | Write throughput: 2756 events/s
+2026-01-01 15:07:13.778 | Written: 2010000
+2026-01-01 15:07:13.778 | Write throughput: 2758 events/s
+2026-01-01 15:07:17.074 | Written: 2020000
+2026-01-01 15:07:17.074 | Write throughput: 2759 events/s
+2026-01-01 15:07:19.960 | Written: 2030000
+2026-01-01 15:07:19.960 | Write throughput: 2762 events/s
+2026-01-01 15:07:24.418 | Written: 2040000
+2026-01-01 15:07:24.418 | Write throughput: 2759 events/s
+2026-01-01 15:07:28.916 | Written: 2050000
+2026-01-01 15:07:28.916 | Write throughput: 2756 events/s
+2026-01-01 15:07:31.877 | Written: 2060000
+2026-01-01 15:07:31.877 | Write throughput: 2758 events/s
+2026-01-01 15:07:34.424 | Written: 2070000
+2026-01-01 15:07:34.424 | Write throughput: 2762 events/s
+2026-01-01 15:07:37.186 | Written: 2080000
+2026-01-01 15:07:37.186 | Write throughput: 2765 events/s
+2026-01-01 15:07:39.991 | Written: 2090000
+2026-01-01 15:07:39.991 | Write throughput: 2768 events/s
+2026-01-01 15:07:42.489 | Written: 2100000
+2026-01-01 15:07:42.489 | Write throughput: 2772 events/s
+2026-01-01 15:07:45.434 | Written: 2110000
+2026-01-01 15:07:45.434 | Write throughput: 2775 events/s
+2026-01-01 15:07:48.225 | Written: 2120000
+2026-01-01 15:07:48.225 | Write throughput: 2778 events/s
+2026-01-01 15:07:51.366 | Written: 2130000
+2026-01-01 15:07:51.366 | Write throughput: 2779 events/s
+2026-01-01 15:07:54.028 | Written: 2140000
+2026-01-01 15:07:54.028 | Write throughput: 2783 events/s
+2026-01-01 15:07:57.118 | Written: 2150000
+2026-01-01 15:07:57.118 | Write throughput: 2784 events/s
+2026-01-01 15:07:59.780 | Written: 2160000
+2026-01-01 15:07:59.780 | Write throughput: 2788 events/s
+2026-01-01 15:08:02.484 | Written: 2170000
+2026-01-01 15:08:02.484 | Write throughput: 2791 events/s
+2026-01-01 15:08:05.463 | Written: 2180000
+2026-01-01 15:08:05.463 | Write throughput: 2793 events/s
+2026-01-01 15:08:08.345 | Written: 2190000
+2026-01-01 15:08:08.345 | Write throughput: 2796 events/s
+2026-01-01 15:08:14.465 | Written: 2200000
+2026-01-01 15:08:14.466 | Write throughput: 2787 events/s
+2026-01-01 15:09:23.474 | Written: 2210000
+2026-01-01 15:09:23.475 | Write throughput: 2574 events/s
+2026-01-01 15:08:25.871 | Written: 2220000
+2026-01-01 15:08:25.871 | Write throughput: 2772 events/s
+2026-01-01 15:08:30.369 | Written: 2230000
+2026-01-01 15:08:30.370 | Write throughput: 2769 events/s
+2026-01-01 15:08:36.170 | Written: 2240000
+2026-01-01 15:08:36.170 | Write throughput: 2761 events/s
+2026-01-01 15:08:40.562 | Written: 2250000
+2026-01-01 15:08:40.563 | Write throughput: 2759 events/s
+2026-01-01 15:08:45.405 | Written: 2260000
+2026-01-01 15:08:45.405 | Write throughput: 2755 events/s
+2026-01-01 15:08:49.392 | Written: 2270000
+2026-01-01 15:08:49.393 | Write throughput: 2753 events/s
+2026-01-01 15:08:52.132 | Written: 2280000
+2026-01-01 15:08:52.132 | Write throughput: 2756 events/s
+2026-01-01 15:08:54.748 | Written: 2290000
+2026-01-01 15:08:54.748 | Write throughput: 2760 events/s
+2026-01-01 15:08:57.275 | Written: 2300000
+2026-01-01 15:08:57.275 | Write throughput: 2763 events/s
+2026-01-01 15:09:00.426 | Written: 2310000
+2026-01-01 15:09:00.426 | Write throughput: 2765 events/s
+2026-01-01 15:09:03.008 | Written: 2320000
+2026-01-01 15:09:03.008 | Write throughput: 2768 events/s
+2026-01-01 15:09:05.517 | Written: 2330000
+2026-01-01 15:09:05.517 | Write throughput: 2772 events/s
+2026-01-01 15:09:08.162 | Written: 2340000
+2026-01-01 15:09:08.162 | Write throughput: 2775 events/s
+2026-01-01 15:09:11.739 | Written: 2350000
+2026-01-01 15:09:11.739 | Write throughput: 2775 events/s
+2026-01-01 15:09:16.302 | Written: 2360000
+2026-01-01 15:09:16.302 | Write throughput: 2772 events/s
+2026-01-01 15:09:19.356 | Written: 2370000
+2026-01-01 15:09:19.356 | Write throughput: 2774 events/s
+2026-01-01 15:09:21.870 | Written: 2380000
+2026-01-01 15:09:21.870 | Write throughput: 2777 events/s
+2026-01-01 15:09:24.357 | Written: 2390000
+2026-01-01 15:09:24.357 | Write throughput: 2781 events/s
+2026-01-01 15:09:27.094 | Written: 2400000
+2026-01-01 15:09:27.094 | Write throughput: 2784 events/s
+2026-01-01 15:09:30.243 | Written: 2410000
+2026-01-01 15:09:30.243 | Write throughput: 2785 events/s
+2026-01-01 15:09:32.930 | Written: 2420000
+2026-01-01 15:09:32.930 | Write throughput: 2788 events/s
+2026-01-01 15:09:35.446 | Written: 2430000
+2026-01-01 15:09:35.446 | Write throughput: 2792 events/s
+2026-01-01 15:09:38.090 | Written: 2440000
+2026-01-01 15:09:38.090 | Write throughput: 2795 events/s
+2026-01-01 15:09:41.675 | Written: 2450000
+2026-01-01 15:09:41.675 | Write throughput: 2795 events/s
+2026-01-01 15:09:44.571 | Written: 2460000
+2026-01-01 15:09:44.571 | Write throughput: 2797 events/s
+2026-01-01 15:09:48.015 | Written: 2470000
+2026-01-01 15:09:48.015 | Write throughput: 2797 events/s
+2026-01-01 15:09:50.969 | Written: 2480000
+2026-01-01 15:09:50.969 | Write throughput: 2799 events/s
+2026-01-01 15:09:53.520 | Written: 2490000
+2026-01-01 15:09:53.520 | Write throughput: 2802 events/s
+2026-01-01 15:09:56.188 | Written: 2500000
+2026-01-01 15:09:56.188 | Write throughput: 2805 events/s
+2026-01-01 15:10:00.757 | Written: 2510000
+2026-01-01 15:10:00.757 | Write throughput: 2802 events/s
+2026-01-01 15:10:05.294 | Written: 2520000
+2026-01-01 15:10:05.294 | Write throughput: 2799 events/s
+2026-01-01 15:10:07.733 | Written: 2530000
+2026-01-01 15:10:07.734 | Write throughput: 2802 events/s
+2026-01-01 15:10:10.766 | Written: 2540000
+2026-01-01 15:10:10.766 | Write throughput: 2804 events/s
+2026-01-01 15:10:13.298 | Written: 2550000
+2026-01-01 15:10:13.298 | Write throughput: 2807 events/s
+2026-01-01 15:10:16.178 | Written: 2560000
+2026-01-01 15:10:16.178 | Write throughput: 2809 events/s
+2026-01-01 15:10:18.743 | Written: 2570000
+2026-01-01 15:10:18.743 | Write throughput: 2812 events/s
+2026-01-01 15:10:21.692 | Written: 2580000
+2026-01-01 15:10:21.692 | Write throughput: 2814 events/s
+2026-01-01 15:10:24.284 | Written: 2590000
+2026-01-01 15:10:24.284 | Write throughput: 2817 events/s
+2026-01-01 15:10:27.017 | Written: 2600000
+2026-01-01 15:10:27.017 | Write throughput: 2820 events/s
+2026-01-01 15:10:29.808 | Written: 2610000
+2026-01-01 15:10:29.808 | Write throughput: 2822 events/s
+2026-01-01 15:10:32.262 | Written: 2620000
+2026-01-01 15:10:32.262 | Write throughput: 2825 events/s
+2026-01-01 15:10:34.593 | Written: 2630000
+2026-01-01 15:10:34.593 | Write throughput: 2829 events/s
+2026-01-01 15:10:37.020 | Written: 2640000
+2026-01-01 15:10:37.020 | Write throughput: 2832 events/s
+2026-01-01 15:10:39.319 | Written: 2650000
+2026-01-01 15:10:39.319 | Write throughput: 2836 events/s
+2026-01-01 15:10:43.396 | Written: 2660000
+2026-01-01 15:10:43.396 | Write throughput: 2834 events/s
+2026-01-01 15:10:47.429 | Written: 2670000
+2026-01-01 15:10:47.430 | Write throughput: 2833 events/s
+2026-01-01 15:10:52.592 | Written: 2680000
+2026-01-01 15:10:52.592 | Write throughput: 2828 events/s
+2026-01-01 15:10:56.879 | Written: 2690000
+2026-01-01 15:10:56.880 | Write throughput: 2826 events/s
+2026-01-01 15:11:01.032 | Written: 2700000
+2026-01-01 15:11:01.032 | Write throughput: 2824 events/s
+2026-01-01 15:11:04.616 | Written: 2710000
+2026-01-01 15:11:04.616 | Write throughput: 2824 events/s
+2026-01-01 15:11:08.382 | Written: 2720000
+2026-01-01 15:11:08.382 | Write throughput: 2823 events/s
+2026-01-01 15:11:12.041 | Written: 2730000
+2026-01-01 15:11:12.041 | Write throughput: 2823 events/s
+2026-01-01 15:11:15.961 | Written: 2740000
+2026-01-01 15:11:15.961 | Write throughput: 2822 events/s
+2026-01-01 15:11:20.718 | Written: 2750000
+2026-01-01 15:11:20.719 | Write throughput: 2818 events/s
+2026-01-01 15:11:26.321 | Written: 2760000
+2026-01-01 15:11:26.321 | Write throughput: 2812 events/s
+2026-01-01 15:11:32.255 | Written: 2770000
+2026-01-01 15:11:32.256 | Write throughput: 2806 events/s
+2026-01-01 15:11:35.621 | Written: 2780000
+2026-01-01 15:11:35.621 | Write throughput: 2806 events/s
+2026-01-01 15:11:38.019 | Written: 2790000
+2026-01-01 15:11:38.019 | Write throughput: 2810 events/s
+2026-01-01 15:11:41.210 | Written: 2800000
+2026-01-01 15:11:41.210 | Write throughput: 2811 events/s
+2026-01-01 15:11:43.900 | Written: 2810000
+2026-01-01 15:11:43.900 | Write throughput: 2813 events/s
+2026-01-01 15:11:47.588 | Written: 2820000
+2026-01-01 15:11:47.588 | Write throughput: 2813 events/s
+2026-01-01 15:11:53.422 | Written: 2830000
+2026-01-01 15:11:53.422 | Write throughput: 2806 events/s
+2026-01-01 15:11:55.891 | Written: 2840000
+2026-01-01 15:11:55.891 | Write throughput: 2809 events/s
+2026-01-01 15:11:58.419 | Written: 2850000
+2026-01-01 15:11:58.419 | Write throughput: 2812 events/s
+2026-01-01 15:12:01.478 | Written: 2860000
+2026-01-01 15:12:01.478 | Write throughput: 2814 events/s
+2026-01-01 15:12:04.042 | Written: 2870000
+2026-01-01 15:12:04.042 | Write throughput: 2816 events/s
+2026-01-01 15:12:06.551 | Written: 2880000
+2026-01-01 15:12:06.551 | Write throughput: 2819 events/s
+2026-01-01 15:12:09.224 | Written: 2890000
+2026-01-01 15:12:09.224 | Write throughput: 2822 events/s
+2026-01-01 15:12:12.049 | Written: 2900000
+2026-01-01 15:12:12.049 | Write throughput: 2824 events/s
+2026-01-01 15:12:14.610 | Written: 2910000
+2026-01-01 15:12:14.610 | Write throughput: 2826 events/s
+2026-01-01 15:12:16.975 | Written: 2920000
+2026-01-01 15:12:16.975 | Write throughput: 2829 events/s
+2026-01-01 15:12:20.138 | Written: 2930000
+2026-01-01 15:12:20.138 | Write throughput: 2830 events/s
+2026-01-01 15:12:22.794 | Written: 2940000
+2026-01-01 15:12:22.794 | Write throughput: 2833 events/s
+2026-01-01 15:12:25.397 | Written: 2950000
+2026-01-01 15:12:25.397 | Write throughput: 2835 events/s
+2026-01-01 15:12:27.981 | Written: 2960000
+2026-01-01 15:12:27.981 | Write throughput: 2838 events/s
+2026-01-01 15:12:29.604 | Consumer finished in 1044.64 seconds
+2026-01-01 15:12:29.604 | number of skipped rows: 0 row
+2026-01-01 15:12:29.658 | ==== THROUGHPUT ====
+2026-01-01 15:12:29.658 | Total events: 2965777
+2026-01-01 15:12:29.658 | Throughput: 2839 events/s
+2026-01-01 15:12:29.661 | ==== END-TO-END LATENCY (CSV → Cassandra) ====
+2026-01-01 15:12:29.661 | P50: 7.64 ms
+2026-01-01 15:12:29.661 | P95: 18.98 ms
+2026-01-01 15:12:29.661 | P99: 56.68 ms
+2026-01-01 15:12:29.661 | ==== PARTITION KEY DISTRIBUTION ====
+2026-01-01 15:12:29.661 | {3: 2647160, 4: 274021, 5: 25289, 1: 12019, 0: 6921, 6: 72, 2: 295}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2026-01-01 16:05:11.782 | Discovered 166 partitions in 0.082s
+2026-01-01 16:05:11.782 | 
+2026-01-01 16:05:11.782 | ==== PARTITION DISTRIBUTION (rows per partition) ====
+2026-01-01 16:05:11.782 | borough=3, idh=18 -> rows=194361
+2026-01-01 16:05:11.782 | borough=3, idh=17 -> rows=186670
+2026-01-01 16:05:11.782 | borough=3, idh=15 -> rows=169599
+2026-01-01 16:05:11.782 | borough=3, idh=16 -> rows=168274
+2026-01-01 16:05:11.782 | borough=3, idh=19 -> rows=164374
+2026-01-01 16:05:11.782 | borough=3, idh=14 -> rows=163329
+2026-01-01 16:05:11.782 | borough=3, idh=13 -> rows=153831
+2026-01-01 16:05:11.782 | borough=3, idh=12 -> rows=149809
+2026-01-01 16:05:11.782 | borough=3, idh=21 -> rows=143372
+2026-01-01 16:05:11.782 | borough=3, idh=20 -> rows=141879
+2026-01-01 16:05:11.782 | borough=3, idh=11 -> rows=137641
+2026-01-01 16:05:11.782 | borough=3, idh=22 -> rows=124866
+2026-01-01 16:05:11.782 | borough=3, idh=10 -> rows=124483
+2026-01-01 16:05:11.782 | borough=3, idh=9 -> rows=115699
+2026-01-01 16:05:11.782 | borough=3, idh=8 -> rows=105858
+2026-01-01 16:05:11.782 | borough=3, idh=23 -> rows=92186
+2026-01-01 16:05:11.782 | borough=3, idh=7 -> rows=73484
+2026-01-01 16:05:11.782 | borough=3, idh=0 -> rows=68318
+2026-01-01 16:05:11.782 | borough=3, idh=1 -> rows=49143
+2026-01-01 16:05:11.782 | borough=3, idh=2 -> rows=35133
+2026-01-01 16:05:11.782 | borough=3, idh=6 -> rows=33436
+2026-01-01 16:05:11.782 | borough=3, idh=3 -> rows=22923
+2026-01-01 16:05:11.782 | borough=4, idh=16 -> rows=19827
+2026-01-01 16:05:11.782 | borough=4, idh=19 -> rows=18269
+2026-01-01 16:05:11.782 | borough=4, idh=17 -> rows=17584
+2026-01-01 16:05:11.782 | borough=4, idh=15 -> rows=17529
+2026-01-01 16:05:11.782 | borough=4, idh=14 -> rows=17413
+2026-01-01 16:05:11.782 | borough=4, idh=22 -> rows=16939
+2026-01-01 16:05:11.782 | borough=4, idh=20 -> rows=16933
+2026-01-01 16:05:11.782 | borough=4, idh=18 -> rows=16588
+2026-01-01 16:05:11.782 | borough=4, idh=21 -> rows=16333
+2026-01-01 16:05:11.782 | borough=4, idh=23 -> rows=15668
+2026-01-01 16:05:11.782 | borough=3, idh=4 -> rows=14556
+2026-01-01 16:05:11.782 | borough=3, idh=5 -> rows=13936
+2026-01-01 16:05:11.782 | borough=4, idh=13 -> rows=13770
+2026-01-01 16:05:11.782 | borough=4, idh=12 -> rows=12241
+2026-01-01 16:05:11.782 | borough=4, idh=10 -> rows=11922
+2026-01-01 16:05:11.782 | borough=4, idh=9 -> rows=10559
+2026-01-01 16:05:11.782 | borough=4, idh=11 -> rows=10503
+2026-01-01 16:05:11.782 | borough=4, idh=0 -> rows=9453
+2026-01-01 16:05:11.782 | borough=4, idh=8 -> rows=8410
+2026-01-01 16:05:11.782 | borough=4, idh=7 -> rows=7511
+2026-01-01 16:05:11.782 | borough=4, idh=6 -> rows=5795
+2026-01-01 16:05:11.782 | borough=4, idh=5 -> rows=3447
+2026-01-01 16:05:11.782 | borough=4, idh=1 -> rows=3401
+2026-01-01 16:05:11.782 | borough=5, idh=8 -> rows=1922
+2026-01-01 16:05:11.782 | borough=5, idh=7 -> rows=1771
+2026-01-01 16:05:11.782 | borough=5, idh=9 -> rows=1649
+2026-01-01 16:05:11.782 | borough=4, idh=2 -> rows=1520
+2026-01-01 16:05:11.782 | borough=5, idh=6 -> rows=1505
+2026-01-01 16:05:11.782 | borough=5, idh=10 -> rows=1407
+2026-01-01 16:05:11.782 | borough=5, idh=12 -> rows=1362
+2026-01-01 16:05:11.782 | borough=5, idh=11 -> rows=1319
+2026-01-01 16:05:11.782 | borough=4, idh=4 -> rows=1249
+2026-01-01 16:05:11.782 | borough=5, idh=13 -> rows=1194
+2026-01-01 16:05:11.782 | borough=4, idh=3 -> rows=1157
+2026-01-01 16:05:11.782 | borough=5, idh=15 -> rows=1101
+2026-01-01 16:05:11.782 | borough=5, idh=14 -> rows=1067
+2026-01-01 16:05:11.782 | borough=5, idh=16 -> rows=988
+2026-01-01 16:05:11.782 | borough=5, idh=17 -> rows=968
+2026-01-01 16:05:11.782 | borough=5, idh=23 -> rows=965
+2026-01-01 16:05:11.782 | borough=5, idh=22 -> rows=930
+2026-01-01 16:05:11.782 | borough=5, idh=18 -> rows=922
+2026-01-01 16:05:11.782 | borough=5, idh=0 -> rows=914
+2026-01-01 16:05:11.782 | borough=5, idh=5 -> rows=896
+2026-01-01 16:05:11.782 | borough=1, idh=16 -> rows=818
+2026-01-01 16:05:11.782 | borough=1, idh=15 -> rows=817
+2026-01-01 16:05:11.782 | borough=1, idh=17 -> rows=795
+2026-01-01 16:05:11.782 | borough=1, idh=18 -> rows=750
+2026-01-01 16:05:11.782 | borough=5, idh=1 -> rows=744
+2026-01-01 16:05:11.782 | borough=1, idh=14 -> rows=730
+2026-01-01 16:05:11.782 | borough=1, idh=13 -> rows=711
+2026-01-01 16:05:11.782 | borough=1, idh=12 -> rows=685
+2026-01-01 16:05:11.782 | borough=5, idh=19 -> rows=681
+2026-01-01 16:05:11.782 | borough=5, idh=4 -> rows=637
+2026-01-01 16:05:11.782 | borough=1, idh=19 -> rows=636
+2026-01-01 16:05:11.783 | borough=1, idh=11 -> rows=631
+2026-01-01 16:05:11.783 | borough=5, idh=2 -> rows=612
+2026-01-01 16:05:11.783 | borough=5, idh=20 -> rows=611
+2026-01-01 16:05:11.783 | borough=0, idh=7 -> rows=593
+2026-01-01 16:05:11.783 | borough=5, idh=21 -> rows=586
+2026-01-01 16:05:11.783 | borough=0, idh=8 -> rows=573
+2026-01-01 16:05:11.783 | borough=1, idh=9 -> rows=563
+2026-01-01 16:05:11.783 | borough=1, idh=21 -> rows=559
+2026-01-01 16:05:11.783 | borough=0, idh=9 -> rows=547
+2026-01-01 16:05:11.783 | borough=0, idh=6 -> rows=543
+2026-01-01 16:05:11.783 | borough=5, idh=3 -> rows=538
+2026-01-01 16:05:11.783 | borough=1, idh=20 -> rows=537
+2026-01-01 16:05:11.783 | borough=1, idh=10 -> rows=530
+2026-01-01 16:05:11.783 | borough=1, idh=22 -> rows=502
+2026-01-01 16:05:11.783 | borough=1, idh=8 -> rows=495
+2026-01-01 16:05:11.783 | borough=0, idh=10 -> rows=490
+2026-01-01 16:05:11.783 | borough=0, idh=11 -> rows=486
+2026-01-01 16:05:11.783 | borough=0, idh=12 -> rows=467
+2026-01-01 16:05:11.783 | borough=1, idh=23 -> rows=428
+2026-01-01 16:05:11.783 | borough=0, idh=13 -> rows=425
+2026-01-01 16:05:11.783 | borough=0, idh=5 -> rows=408
+2026-01-01 16:05:11.783 | borough=1, idh=7 -> rows=402
+2026-01-01 16:05:11.783 | borough=0, idh=14 -> rows=376
+2026-01-01 16:05:11.783 | borough=1, idh=0 -> rows=369
+2026-01-01 16:05:11.783 | borough=0, idh=15 -> rows=335
+2026-01-01 16:05:11.783 | borough=0, idh=16 -> rows=333
+2026-01-01 16:05:11.783 | borough=1, idh=1 -> rows=282
+2026-01-01 16:05:11.783 | borough=0, idh=17 -> rows=247
+2026-01-01 16:05:11.783 | borough=1, idh=2 -> rows=222
+2026-01-01 16:05:11.783 | borough=0, idh=18 -> rows=192
+2026-01-01 16:05:11.783 | borough=0, idh=4 -> rows=191
+2026-01-01 16:05:11.783 | borough=1, idh=6 -> rows=178
+2026-01-01 16:05:11.783 | borough=1, idh=3 -> rows=154
+2026-01-01 16:05:11.783 | borough=1, idh=5 -> rows=115
+2026-01-01 16:05:11.783 | borough=1, idh=4 -> rows=110
+2026-01-01 16:05:11.783 | borough=0, idh=19 -> rows=102
+2026-01-01 16:05:11.783 | borough=0, idh=0 -> rows=95
+2026-01-01 16:05:11.783 | borough=0, idh=1 -> rows=92
+2026-01-01 16:05:11.783 | borough=0, idh=23 -> rows=85
+2026-01-01 16:05:11.783 | borough=0, idh=22 -> rows=84
+2026-01-01 16:05:11.783 | borough=0, idh=21 -> rows=81
+2026-01-01 16:05:11.783 | borough=0, idh=20 -> rows=71
+2026-01-01 16:05:11.783 | borough=0, idh=3 -> rows=62
+2026-01-01 16:05:11.783 | borough=0, idh=2 -> rows=43
+2026-01-01 16:05:11.783 | borough=2, idh=17 -> rows=37
+2026-01-01 16:05:11.783 | borough=2, idh=14 -> rows=35
+2026-01-01 16:05:11.783 | borough=2, idh=15 -> rows=33
+2026-01-01 16:05:11.783 | borough=2, idh=16 -> rows=26
+2026-01-01 16:05:11.783 | borough=2, idh=12 -> rows=23
+2026-01-01 16:05:11.783 | borough=2, idh=13 -> rows=21
+2026-01-01 16:05:11.783 | borough=2, idh=18 -> rows=20
+2026-01-01 16:05:11.783 | borough=2, idh=19 -> rows=12
+2026-01-01 16:05:11.783 | borough=2, idh=5 -> rows=11
+2026-01-01 16:05:11.783 | borough=2, idh=7 -> rows=11
+2026-01-01 16:05:11.783 | borough=2, idh=10 -> rows=10
+2026-01-01 16:05:11.783 | borough=2, idh=11 -> rows=10
+2026-01-01 16:05:11.783 | borough=2, idh=8 -> rows=9
+2026-01-01 16:05:11.783 | borough=2, idh=9 -> rows=9
+2026-01-01 16:05:11.783 | borough=2, idh=6 -> rows=8
+2026-01-01 16:05:11.783 | borough=6, idh=17 -> rows=7
+2026-01-01 16:05:11.783 | borough=6, idh=1 -> rows=6
+2026-01-01 16:05:11.783 | borough=2, idh=4 -> rows=6
+2026-01-01 16:05:11.783 | borough=6, idh=0 -> rows=6
+2026-01-01 16:05:11.783 | borough=6, idh=5 -> rows=5
+2026-01-01 16:05:11.783 | borough=6, idh=4 -> rows=5
+2026-01-01 16:05:11.783 | borough=2, idh=20 -> rows=4
+2026-01-01 16:05:11.783 | borough=6, idh=22 -> rows=4
+2026-01-01 16:05:11.783 | borough=6, idh=12 -> rows=4
+2026-01-01 16:05:11.783 | borough=6, idh=21 -> rows=4
+2026-01-01 16:05:11.783 | borough=6, idh=6 -> rows=4
+2026-01-01 16:05:11.783 | borough=2, idh=21 -> rows=3
+2026-01-01 16:05:11.783 | borough=6, idh=14 -> rows=3
+2026-01-01 16:05:11.783 | borough=6, idh=2 -> rows=3
+2026-01-01 16:05:11.783 | borough=6, idh=8 -> rows=3
+2026-01-01 16:05:11.783 | borough=6, idh=23 -> rows=2
+2026-01-01 16:05:11.783 | borough=6, idh=13 -> rows=2
+2026-01-01 16:05:11.783 | borough=6, idh=18 -> rows=2
+2026-01-01 16:05:11.783 | borough=2, idh=23 -> rows=2
+2026-01-01 16:05:11.783 | borough=6, idh=15 -> rows=2
+2026-01-01 16:05:11.783 | borough=6, idh=20 -> rows=2
+2026-01-01 16:05:11.783 | borough=2, idh=3 -> rows=2
+2026-01-01 16:05:11.783 | borough=6, idh=3 -> rows=2
+2026-01-01 16:05:11.783 | borough=6, idh=7 -> rows=2
+2026-01-01 16:05:11.783 | borough=6, idh=11 -> rows=1
+2026-01-01 16:05:11.783 | borough=6, idh=9 -> rows=1
+2026-01-01 16:05:11.783 | borough=2, idh=22 -> rows=1
+2026-01-01 16:05:11.783 | borough=6, idh=10 -> rows=1
+2026-01-01 16:05:11.783 | borough=2, idh=2 -> rows=1
+2026-01-01 16:05:11.783 | borough=2, idh=1 -> rows=1
+2026-01-01 16:05:11.783 | borough=6, idh=19 -> rows=1
+2026-01-01 16:05:11.783 | 
+2026-01-01 16:05:11.783 | ==== TIMING ====
+2026-01-01 16:05:11.783 | Partition discovery: 0.082s
+2026-01-01 16:05:11.783 | Counting partitions: 67.717s
+2026-01-01 16:05:11.783 | Total time: 67.799s
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2026-01-01 21:54:45.486 | [BENCH 1 - COUNT BY BOROUGH] elapsed = 61.183s
+2026-01-01 21:54:45.486 | [BENCH 2 - SUM FARE BY BOROUGH] elapsed = 46.767s
+2026-01-01 21:54:45.487 | [BENCH 3 - COUNT BY PASSENGER_COUNT] elapsed = 1.218s
+2026-01-01 21:54:45.487 | [BENCH 4 - INVALID TRIP SCAN] elapsed = 183.817s
+2026-01-01 21:54:45.487 | 
+2026-01-01 21:54:45.487 | TOTAL EXECUTION TIME: 293.103s

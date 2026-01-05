@@ -1,0 +1,103 @@
+services:
+  # ==============================
+  # CONFIG SERVER
+  # ==============================
+  mongo-config:
+    image: mongo:7.0
+    container_name: mongo-config
+    command: >
+      mongod --configsvr --replSet configReplSet
+             --port 27019 --bind_ip_all
+    volumes:
+      - mongo-config-data:/data/db
+    networks:
+      - taxi-pipeline-network
+
+  # ==============================
+  # SHARD 1
+  # ==============================
+  mongo-shard-1:
+    image: mongo:7.0
+    container_name: mongo-shard-1
+    command: >
+      mongod --shardsvr --replSet shard1
+             --port 27018 --bind_ip_all
+    volumes:
+      - mongo-shard1-data:/data/db
+    networks:
+      - taxi-pipeline-network
+
+  # ==============================
+  # SHARD 2
+  # ==============================
+  mongo-shard-2:
+    image: mongo:7.0
+    container_name: mongo-shard-2
+    command: >
+      mongod --shardsvr --replSet shard2
+             --port 27018 --bind_ip_all
+    volumes:
+      - mongo-shard2-data:/data/db
+    networks:
+      - taxi-pipeline-network
+
+  # ==============================
+  # SHARD 3
+  # ==============================
+  mongo-shard-3:
+    image: mongo:7.0
+    container_name: mongo-shard-3
+    command: >
+      mongod --shardsvr --replSet shard3
+             --port 27018 --bind_ip_all
+    volumes:
+      - mongo-shard3-data:/data/db
+    networks:
+      - taxi-pipeline-network
+
+  # ==============================
+  # MONGOS ROUTER
+  # ==============================
+  mongos:
+    image: mongo:7.0
+    container_name: mongos
+    depends_on:
+      - mongo-config
+      - mongo-shard-1
+      - mongo-shard-2
+      - mongo-shard-3
+    command: >
+      mongos --configdb configReplSet/mongo-config:27019
+             --bind_ip_all
+    ports:
+      - "27017:27017"
+    networks:
+      - taxi-pipeline-network
+
+  # ==============================
+  # KAFKA → MONGODB CONSUMER
+  # ==============================
+  mongodb-consumer:
+    build:
+      context: ../..
+      dockerfile: docker/mongodb/Dockerfile
+    container_name: mongodb-consumer
+    environment:
+      KAFKA_BOOTSTRAP_SERVERS: "kafka-1:9092,kafka-2:9094,kafka-3:9096"
+      KAFKA_TOPIC: "taxi.raw"
+      MONGO_URI: "mongodb://mongos:27017"
+    networks:
+      - taxi-pipeline-network
+    depends_on:
+      - mongos
+
+volumes:
+  mongo-config-data:
+  mongo-shard1-data:
+  mongo-shard2-data:
+  mongo-shard3-data:
+
+
+networks:
+  taxi-pipeline-network:
+    external: true

@@ -1,0 +1,164 @@
+-- how to time cqlsh requests.
+EXPAND ON;
+ou redémarrer cqlsh en interactif (pas -e).
+
+-- default
+CREATE KEYSPACE IF NOT EXISTS bdabd
+WITH replication = {'class': 'SimpleStrategy', 'replication_factor': 2};
+TRUNCATE bdabd.trips;
+TRUNCATE bdabd.borough;
+CREATE TABLE IF NOT EXISTS  bdabd.borough (
+    idb int PRIMARY KEY,
+    borough text
+);
+CREATE TABLE IF NOT EXISTS bdabd.trips (
+    trip_id int,
+    pickup_datetime text,
+    pickup_logi text,
+    pickup_lati text,
+    pickup_borough_id int,
+    dropoff_logi text,
+    dropoff_lati text,
+    dropoff_borough_id int,
+    fare_amount float,
+    trip_distance float,
+    passenger_count int,
+    PRIMARY KEY (pickup_borough_id, trip_id)
+);
+CREATE TABLE IF NOT EXISTS  bdabd.expirments (
+    id int PRIMARY KEY,
+    expirment_name text,
+    secondss double);
+
+-- benchmarking figure out a boucle (then to send the results i ll order them.)
+-- 1
+SELECT borough, COUNT(*) 
+FROM trips_by_borough_hour 
+WHERE borough = ?;
+-- we cant do volume horaire, we dont have la dure
+SELECT borough, SUM(fare_amount) 
+FROM trips_by_borough_hour 
+WHERE borough = ?;
+-- 2
+SELECT passenger_count, COUNT(*)
+FROM trips_by_borough_hour 
+WHERE passenger_count = ?;
+-- 3
+SELECT *
+FROM trips_by_borough_hour 
+WHERE passenger_count <= 0
+or (pickup_logi = dropoff_logi and dropoff_lati = pickup_lati)
+or fare_amount <= 0
+or trip_distance <= 0
+or dropoff_hour <= pickup_hour;
+
+
+-- différents schémas de partition_key
+-- borough + hour
+
+CREATE KEYSPACE IF NOT EXISTS bdabd
+WITH replication = {'class': 'SimpleStrategy', 'replication_factor': 2};
+CREATE TABLE IF NOT EXISTS  bdabd.borough (
+    idb int PRIMARY KEY,
+    borough text
+);
+CREATE TABLE IF NOT EXISTS bdabd.trips (
+    trip_id int,
+    pickup_datetime text,
+    pickup_logi text,
+    pickup_lati text,
+    pickup_borough_id int,
+    dropoff_logi text,
+    dropoff_lati text,
+    dropoff_borough_id int,
+    fare_amount float,
+    trip_distance float,
+    passenger_count int,
+    idh int,
+    PRIMARY KEY ((pickup_borough_id, idh), trip_id)
+);
+
+CREATE TABLE IF NOT EXISTS bdabd.passenger_counts (
+    idp int PRIMARY KEY,
+    passenger_count int
+);
+CREATE TABLE bdabd.trips_by_passenger_count (
+    passenger_count int,
+    idh int,
+    pickup_borough_id int,
+    trip_id int,
+    PRIMARY KEY ((passenger_count), trip_id)
+);
+
+-- pickup_datetime_bucket 
+CREATE TABLE IF NOT EXISTS  bdabd.date_heure (
+    iddh int primary key,
+    idt int,
+    idd int
+)
+CREATE TABLE IF NOT EXISTS  bdabd.borough (
+    idb int PRIMARY KEY,
+    borough text
+);
+CREATE TABLE IF NOT EXISTS bdabd.trips (
+    trip_id int,
+    pickup_datetime text,
+    pickup_logi text,
+    pickup_lati text,
+    pickup_borough_id int,
+    dropoff_logi text,
+    dropoff_lati text,
+    dropoff_borough_id int,
+    fare_amount float,
+    trip_distance float,
+    passenger_count int,
+    iddh int,
+    PRIMARY KEY (iddh, trip_id)
+);
+
+-- clé UUID aléatoire
+CREATE TABLE IF NOT EXISTS  bdabd.borough (
+    idb int PRIMARY KEY,
+    borough text
+);
+CREATE TABLE IF NOT EXISTS bdabd.tripsE (
+    trip_id int PRIMARY KEY,
+    pickup_datetime text,
+    pickup_logi text,
+    pickup_lati text,
+    pickup_borough_id int,
+    dropoff_logi text,
+    dropoff_lati text,
+    dropoff_borough_id int,
+    fare_amount float,
+    trip_distance float,
+    passenger_count int
+);
+
+-- materialized viwes
+-- gpt gave some ideas
+
+CREATE TABLE bdabd.passenger_counts (
+    passenger_count int PRIMARY KEY,
+    total_trips counter
+    total_trips int
+);
+INSERT INTO bdabd.passenger_counts (passenger_count, total_trips) VALUES (0, 2111);
+
+INSERT INTO bdabd.passenger_counts (passenger_count, total_trips) VALUES (1, 2780064);
+
+INSERT INTO bdabd.passenger_counts (passenger_count, total_trips) VALUES (2, 107444);
+INSERT INTO bdabd.passenger_counts (passenger_count, total_trips) VALUES (3, 32200);
+INSERT INTO bdabd.passenger_counts (passenger_count, total_trips) VALUES (4, 19926);
+INSERT INTO bdabd.passenger_counts (passenger_count, total_trips) VALUES (5, 14127);
+INSERT INTO bdabd.passenger_counts (passenger_count, total_trips) VALUES (6, 9895);
+INSERT INTO bdabd.passenger_counts (passenger_count, total_trips) VALUES (7, 1);
+INSERT INTO bdabd.passenger_counts (passenger_count, total_trips) VALUES (8, 9);
+INSERT INTO bdabd.passenger_counts (passenger_count, total_trips) VALUES (9, 0);
+
+
+--just example how we use consistancy
+CONSISTENCY QUORUM;
+SELECT * FROM users_by_country WHERE country='US';
+CONSISTENCY ONE;  -- or LOCAL_ONE idk
+SELECT * FROM users_by_country WHERE country='US';

@@ -1,0 +1,110 @@
+version: "3.8"
+
+services:
+  # ============================================
+  # CASSANDRA CLUSTER
+  # ============================================
+  cassandra-1:
+    image: cassandra:4.1
+    container_name: cassandra-1
+    hostname: cassandra-1
+    mem_limit: 2g # Limite RAM docker
+    environment:
+      - CASSANDRA_CLUSTER_NAME=TaxiCluster
+      - CASSANDRA_SEEDS=cassandra-1
+      - CASSANDRA_DC=dc1
+      - CASSANDRA_RACK=rack1
+      - CASSANDRA_ENDPOINT_SNITCH=GossipingPropertyFileSnitch
+      # --- CONFIGURATION DE SURVIE ---
+      - MAX_HEAP_SIZE=512M
+      - HEAP_NEWSIZE=64M
+      # On désactive la vérification agressive pour que ça démarre plus vite
+      - JVM_OPTS=-Dcassandra.skip_wait_for_gossip_to_settle=0
+    ports:
+      - "9042:9042" # Port standard
+    networks:
+      - taxi-pipeline-network
+    healthcheck:
+      test: [ "CMD", "cqlsh", "-e", "describe keyspaces" ]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 60s
+
+  cassandra-2:
+    image: cassandra:4.1
+    container_name: cassandra-2
+    hostname: cassandra-2
+    mem_limit: 2g
+    environment:
+      - CASSANDRA_CLUSTER_NAME=TaxiCluster
+      - CASSANDRA_SEEDS=cassandra-1
+      - CASSANDRA_DC=dc1
+      - CASSANDRA_RACK=rack1
+      - CASSANDRA_ENDPOINT_SNITCH=GossipingPropertyFileSnitch
+      # --- CONFIGURATION DE SURVIE ---
+      - MAX_HEAP_SIZE=512M
+      - HEAP_NEWSIZE=64M
+      # On désactive la vérification agressive pour que ça démarre plus vite
+      - JVM_OPTS=-Dcassandra.skip_wait_for_gossip_to_settle=0
+    ports:
+      - "9043:9042" # Mappé sur 9043 pour accès hôte distinct
+    depends_on:
+      cassandra-1:
+        condition: service_healthy
+    networks:
+      - taxi-pipeline-network
+
+  cassandra-3:
+    image: cassandra:4.1
+    container_name: cassandra-3
+    hostname: cassandra-3
+    mem_limit: 2g
+    environment:
+      - CASSANDRA_CLUSTER_NAME=TaxiCluster
+      - CASSANDRA_SEEDS=cassandra-1
+      - CASSANDRA_DC=dc1
+      - CASSANDRA_RACK=rack1
+      - CASSANDRA_ENDPOINT_SNITCH=GossipingPropertyFileSnitch
+      # --- CONFIGURATION DE SURVIE ---
+      - MAX_HEAP_SIZE=512M
+      - HEAP_NEWSIZE=64M
+      # On désactive la vérification agressive pour que ça démarre plus vite
+      - JVM_OPTS=-Dcassandra.skip_wait_for_gossip_to_settle=0
+    ports:
+      - "9044:9042" # Mappé sur 9044 pour accès hôte distinct
+    depends_on:
+      cassandra-1:
+        condition: service_healthy
+    networks:
+      - taxi-pipeline-network
+
+  # ============================================
+  # CONSUMER (Kafka -> Cassandra)
+  # ============================================
+  cassandra-consumer:
+    build:
+      context: ../../ # Remonte à la racine du projet
+      dockerfile: docker/cassandra/Dockerfile
+    container_name: cassandra-consumer
+    restart: on-failure
+    depends_on:
+      cassandra-1:
+        condition: service_healthy
+      # Note: On dépend de Kafka (réseau), mais on ne peut pas mettre 
+      # depends_on ici car Kafka est dans un autre docker-compose.
+      # Le code Python doit gérer le "wait_for_kafka".
+    environment:
+      # Noms des services définis dans le réseau Docker
+      KAFKA_BOOTSTRAP_SERVERS: "kafka-1:9092,kafka-2:9094,kafka-3:9096"
+      KAFKA_TOPIC: "taxi.raw"
+      KAFKA_GROUP_ID: "cassandra-consumer-group"
+      CASSANDRA_HOSTS: "cassandra-1,cassandra-2,cassandra-3"
+      CASSANDRA_PORT: "9042"
+      CASSANDRA_KEYSPACE: "taxi_data"
+    networks:
+      - taxi-pipeline-network
+
+networks:
+  taxi-pipeline-network:
+    external: true

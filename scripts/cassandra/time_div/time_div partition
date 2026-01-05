@@ -1,0 +1,84 @@
+from cassandra.cluster import Cluster
+from cassandra.query import SimpleStatement
+from cassandra import ConsistencyLevel
+import time
+import matplotlib.pyplot as plt
+
+
+cluster = Cluster(['cassandra1'], port=9042)
+session = cluster.connect('bdabd')
+session.default_consistency_level = ConsistencyLevel.ONE
+
+
+stmt_partitions = SimpleStatement(
+    """
+    SELECT DISTINCT iddh
+    FROM trips
+    """,
+    fetch_size=500
+)
+
+start = time.time()
+partitions = list(session.execute(stmt_partitions, timeout=220))
+t_partitions = time.time() - start
+
+print(f"Discovered {len(partitions)} partitions in {t_partitions:.3f}s")
+
+
+stmt_scan = SimpleStatement(
+    """
+    SELECT trip_id
+    FROM trips
+    WHERE iddh = %s
+    """,
+    fetch_size=500
+)
+
+results = []
+
+start = time.time()
+
+for p in partitions:
+    iddh = p.iddh
+    count = 0
+
+    rows = session.execute(
+        stmt_scan,
+        (iddh,),
+        timeout=220
+    )
+
+    for _ in rows:
+        count += 1
+
+    results.append((iddh, count))
+    time.sleep(0.05)
+
+t_counts = time.time() - start
+
+
+results.sort(key=lambda x: x[1], reverse=True)
+
+print("\n==== PARTITION DISTRIBUTION (rows per iddh) ====")
+for h, c in results:
+    print(f"iddh={h} -> rows={c}")
+
+print("\n==== TIMING ====")
+print(f"Partition discovery: {t_partitions:.3f}s")
+print(f"Counting partitions: {t_counts:.3f}s")
+print(f"Total time: {t_partitions + t_counts:.3f}s")
+
+
+iddh_values = [h for h, _ in results]
+counts = [c for _, c in results]
+
+plt.figure(figsize=(15, 5))
+plt.bar(range(len(results)), counts)
+plt.xlabel("Partitions (iddh)")
+plt.ylabel("Rows per partition")
+plt.title("Partition Distribution by iddh")
+plt.xticks([])
+
+plt.tight_layout()
+plt.savefig("/data/partition_distribution_iddh.png")
+plt.close()
